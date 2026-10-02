@@ -68,7 +68,7 @@ Este proyecto desarrolla una aplicación que:
 - **Idioma:** español.
 - **Formato de HU:** `Como [usuario], quiero [acción], para [beneficio]`.
 - **Prioridad:** Alta / Media / Baja.
-- **Tamaño:** S / M / L (o puntos).
+- **Tamaño:** S / M / L.
 - **Etiquetas en issues:** `HU`, `task`, `bug`, `doc`, `sprint-1`, etc.
 - **Milestones:** uno por sprint (`Sprint 1`, `Sprint 2`, `Sprint 3`).
 
