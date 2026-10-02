@@ -1,6 +1,6 @@
 ### HU-01: Mapa con mi ubicación
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver mi ubicación en un mapa
 - **Para**: orientarme
 - **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
@@ -12,7 +12,7 @@
 
 ### HU-02: Visualización del campus
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver el modelo 3D con los edificios y árboles de la facultad en mi PC
 - **Para**: para orientarme
 - **Criterios de aceptación**:
@@ -24,7 +24,7 @@
 
 ### HU-03: Navegación en el mapa
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: poder rotar, hacer zoom, vista plana, cambiar de 2D a 3D
 - **Para**: poder moverme en el campus
 - **Criterios de aceptación**:
@@ -36,7 +36,7 @@
 
 ### HU-04: 
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
 - **Para**: ver la iluminación del mapa
 - **Criterios de aceptación**:
@@ -48,7 +48,7 @@
 
 ### HU-05: Título
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: tener un slider
 - **Para**: poder mover las horas y así observar el cambio de la posición del sol
 - **Criterios de aceptación**:
@@ -60,7 +60,7 @@
 
 ### HU-06: Título
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver cómo el sol proyecta las sombras de un edificio o un árbol sobre el suelo
 - **Para**: poder mover las horas y así observar el cambio de la posición del sol
 - **Criterios de aceptación**:
@@ -72,7 +72,7 @@
 
 ### HU-07: Título
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: poder seleccionar una hora determinada
 - **Para**: ver dónde habrá sombra
 - **Criterios de aceptación**:
@@ -84,7 +84,7 @@
 
 ### HU-08: Título
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: seleccionar un sitio determinado
 - **Para**: ver a qué hora habrá sombra
 - **Criterios de aceptación**:
@@ -96,7 +96,7 @@
 
 ### HU-09: Título
 
-- **Rol**: `peatón` / `conductor` / `ciclista`
+- **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: saber como cambia la localización y cantidad de sombra a lo largo de las estaciones
 - **Para**: poder planificar rutas futuras.
 - **Criterios de aceptación**:
