@@ -38,7 +38,6 @@ Este proyecto desarrolla una aplicación que:
   - [Sprint 2](Sprint-2)
   - [Sprint 3](Sprint-3)
 - [Actas de reunión](Actas)
-- [Decisiones de arquitectura (ADRs)](ADRs)
 - [Gestión de riesgos](Riesgos)
 - [Guía de contribución](Contribucion)
 - [Instalación y puesta en marcha](Instalacion)
