@@ -40,7 +40,7 @@
 
 ## Criterios de aceptación
 
-Los criterios detallados de cada HU se encuentran en la página de [historias de usuario](Historias-de-usuario) o en el issue correspondiente. 
+Los criterios detallados de cada HU se encuentran en la página de [historias de usuario](Historias-de-usuario) o en el [issue](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues) correspondiente. 
 
 ## Estados
 
