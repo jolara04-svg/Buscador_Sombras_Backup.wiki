@@ -4,7 +4,6 @@
 - **Quiero**: ver mi ubicación en un mapa
 - **Para**: orientarme
 - **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
-  - ...
 - **Prioridad**: Alta / Media / Baja (?)
 - **Tamaño**: S / M / L (?)
 - **Sprint**: (?)
@@ -13,28 +12,37 @@
 ### HU-02: Visualización del campus
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: ver el modelo 3D con los edificios y árboles de la facultad en mi PC
+- **Quiero**: visualizar el campus con edificios y arboles
 - **Para**: para orientarme
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
-- **Sprint**: 
-- **Issue**: 
+- **Criterios de aceptación**: se cargan los modelos representativos de edificios y árboles en la pantalla (?)
+- **Prioridad**: Alta / Media / Baja (?)
+- **Tamaño**: S / M / L (?)
+- **Sprint**: (?)
+- **Issue**: (?)
 
-### HU-03: Navegación en el mapa
+### HU-03: Navegación en el mapa 1
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: poder rotar, hacer zoom, vista plana, cambiar de 2D a 3D
-- **Para**: poder moverme en el campus
-- **Criterios de aceptación**:
-  - ...
+- **Quiero**: poder rotar y hacer zoom en el mapa 3D
+- **Para**: explorar el campus desde distintos ángulos
+- **Criterios de aceptación**: controles de rotación y zoom, la vista cambia sin recargar
 - **Prioridad**: Alta / Media / Baja
 - **Tamaño**: S / M / L
 - **Sprint**: 
 - **Issue**: 
 
-### HU-04: 
+### HU-04: Navegación en el mapa 2
+
+- **Rol**: `peatón` / `ciclista` / `conductor`
+- **Quiero**: alternar entre 2D y 3D
+- **Para**: elegir la perspectiva más cómoda
+- **Criterios de aceptación**: botón para alternar, la vista cambia sin recargar la pantalla de nuevo
+- **Prioridad**: Alta / Media / Baja
+- **Tamaño**: S / M / L
+- **Sprint**: 
+- **Issue**: 
+
+### HU-05: Posición solar por fecha y hora
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
