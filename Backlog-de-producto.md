@@ -30,11 +30,11 @@
 
 ## Épicas
 
-- **Visualización:** HU-01, HU-02, HU-03.
-- **Simulación solar:** HU-04 a HU-09.
-- **Rutas:** HU-10, HU-12, HU-13, HU-14, HU-15.
-- **Búsqueda:** HU-11.
-- **Aparcamiento:** HU-16, HU-17.
+- **Visualización:** HU-01 a HU-04.
+- **Simulación solar:** HU-05 a HU-10.
+- **Rutas:** HU-11, HU-13, HU-14, HU-15, HU-16.
+- **Búsqueda:** HU-12.
+- **Aparcamiento:** HU-17, HU-18.
 - **Comunidad:** HU-19.
 
 ## Criterios de aceptación
