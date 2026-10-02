@@ -52,10 +52,10 @@ Este proyecto desarrolla una aplicación que:
 | Nombre | Rol Scrum | GitHub |
 |---|---|---|
 | Galileo García Herraiz | Product Owner | @usuario1 |
-| Ouyang Zhou Zhou | Scrum Master | @whymee-byte |
-| Min Guan | Desarrollador | @Min-Guan |
-| José Manuel Lara Domenech | Desarrollador | @jolara04-svg |
-| Víctor Sánchez Romero | Desarrollador | @visanc11 |
+| Ouyang Zhou Zhou | Scrum Master | [@whymee-byte](https://github.com/whymee-byte) |
+| Min Guan | Desarrollador | [@Min-Guan](https://github.com/Min-Guan) |
+| José Manuel Lara Domenech | Desarrollador | [@jolara04-svg](https://github.com/jolara04-svg) |
+| Víctor Sánchez Romero | Desarrollador | [@visanc11](https://github.com/visanc11) |
 
 ---
 
