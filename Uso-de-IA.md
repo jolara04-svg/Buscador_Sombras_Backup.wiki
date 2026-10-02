@@ -1,5 +1,3 @@
-# Uso de IA
-
 En este proyecto estamos usando IA generativa como apoyo al desarrollo. En esta página documentamos qué herramientas estamos usando, para qué y cómo validamos el resultado.
 
 ## Herramientas utilizadas
