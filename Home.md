@@ -33,7 +33,7 @@ Este proyecto desarrolla una aplicación que:
 
 - [Backlog de producto](Backlog-de-producto)
 - [Historias de usuario](Historias-de-usuario)
-- [Sprints](Sprints)
+- Sprints
   - [Sprint 1](Sprint-1)
 - [Actas de reunión](Actas)
 - [Gestión de riesgos](Riesgos)
