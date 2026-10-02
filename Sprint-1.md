@@ -16,7 +16,8 @@
 - Roles Scrum asignados.  
 - Lenguajes y tecnologías decididos.  
 - Repositorio, Wiki y tablero Kanban configurados.  
-- Convenciones de issues, ramas y milestones definidas.  
+- Convenciones de issues, ramas y milestones definidas. 
+ 
 **Backlog actualizado**: ...  
 
 ## Sprint Retrospective 
