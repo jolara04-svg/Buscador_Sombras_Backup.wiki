@@ -27,7 +27,7 @@ Este proyecto desarrolla una aplicación que:
 - [Plantilla de HU](Plantilla-HU): formato común para redactar historias.
 - [Plantilla de Sprint](Plantilla-Sprint): formato común para anotar sprints.
 - [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
-- [Reflexion final](Reflexin final): ...
+- [Reflexión final](Sprint-1):  ...
 
 ---
 
