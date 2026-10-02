@@ -1,16 +1,16 @@
-### HU-01: Título
+### HU-01: Mapa con mi ubicación
 
 - **Rol**: `peatón` / `conductor` / `ciclista`
-- **Quiero**: tener un mapa a mi disposición
-- **Para**: observar mi localización
-- **Criterios de aceptación**:
+- **Quiero**: ver mi ubicación en un mapa
+- **Para**: orientarme
+- **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
   - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
-- **Sprint**: 
-- **Issue**: 
+- **Prioridad**: Alta / Media / Baja (?)
+- **Tamaño**: S / M / L (?)
+- **Sprint**: (?)
+- **Issue**: (?)
 
-### HU-02: Título
+### HU-02: Visualización del campus
 
 - **Rol**: `peatón` / `conductor` / `ciclista`
 - **Quiero**: ver el modelo 3D con los edificios y árboles de la facultad en mi PC
@@ -22,7 +22,7 @@
 - **Sprint**: 
 - **Issue**: 
 
-### HU-03: Título
+### HU-03: Navegación en el mapa
 
 - **Rol**: `peatón` / `conductor` / `ciclista`
 - **Quiero**: poder rotar, hacer zoom, vista plana, cambiar de 2D a 3D
@@ -34,7 +34,7 @@
 - **Sprint**: 
 - **Issue**: 
 
-### HU-04: Título
+### HU-04: 
 
 - **Rol**: `peatón` / `conductor` / `ciclista`
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
