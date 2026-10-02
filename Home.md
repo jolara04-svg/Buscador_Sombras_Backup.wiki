@@ -7,6 +7,7 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la 
 **Repositorio:** [enlace al repo](https://github.com/jolara04-svg/Buscador_Sombras_Seguro)  
 **Tablero:** [enlace a Projects](https://github.com/users/jolara04-svg/projects/1)  
 **Issues:** [enlace a issues](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues)
+ 
 **README:** [enlace al README](https://github.com/jolara04-svg/Buscador_Sombras_Seguro#readme)
 
 ---
