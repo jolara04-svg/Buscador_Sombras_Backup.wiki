@@ -25,7 +25,9 @@ Este proyecto desarrolla una aplicación que:
 
 - [Backlog de producto](Backlog-de-producto): todas las Historias de Usuario (HU) con prioridad, tamaño y criterios de aceptación.
 - [Plantilla de HU](Plantilla-HU): formato común para redactar historias.
+- [Plantilla de Sprint](Plantilla-Sprint): formato común para anotar sprints.
 - [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
+- [Reflexión final](Reflexión final): ...
 
 ---
 
