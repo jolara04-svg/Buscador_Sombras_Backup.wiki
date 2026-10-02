@@ -196,7 +196,7 @@
 - **Sprint**: 
 - **Issue**:
 
-### HU-19: Título
+### HU-19: Reportar cambios en el mapa
 
 - **Rol**: `peatón` / `ciclista`/ `conductor`
 - **Quiero**: reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento)
