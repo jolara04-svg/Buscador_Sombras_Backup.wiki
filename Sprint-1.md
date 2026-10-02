@@ -1,7 +1,7 @@
 ## Sprint Planning
 
-**Fechas**: 23/09/26  
-**Objetivo**: Definición de HUs, organización del equipo  
+**Fechas**: 21/09/26-04/10/26  
+**Objetivo**: Definición de HUs, organización del equipo y roles, elección de tecnologías, configuración de repositorio, wiki y projects.   
 
 ## Sprint Review
 
