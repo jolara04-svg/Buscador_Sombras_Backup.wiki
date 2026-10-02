@@ -8,24 +8,25 @@
 
 | ID | Título | Rol | Quiero | Para | Prioridad | Tamaño | Sprint | Issue | Estado | Épica |
 |---|---|---|---|---|---|---|---|---|---|---|
-| HU-01 | Mapa con mi ubicación | Peatón | ver mi ubicación en un mapa | orientarme | Alta | M | 1 | # | Pendiente | Visualización |
-| HU-02 | Visualización 3D del campus | Usuario | visualizar el campus en 3D con edificios y árboles | orientarme | Alta | L | 1 | # | Pendiente | Visualización |
-| HU-03 | Navegación y cambio de vista | Usuario | rotar, hacer zoom y alternar 2D/3D | explorar el campus cómodamente | Alta | M | 2 | # | Pendiente | Visualización |
-| HU-04 | Posición solar por fecha y hora | Usuario | ver la posición del sol para una fecha y hora | entender la iluminación del campus | Alta | M | 2 | # | Pendiente | Simulación solar |
-| HU-05 | Simulación horaria del sol | Usuario | simular el paso del tiempo | ver cómo cambia la posición del sol | Alta | M | 2 | # | Pendiente | Simulación solar |
-| HU-06 | Proyección de sombras | Usuario | ver las sombras proyectadas por edificios y árboles | identificar zonas de sombra | Alta | L | 2 | # | Pendiente | Simulación solar |
-| HU-07 | Consulta de sombra por hora | Usuario | seleccionar una hora concreta | ver dónde habrá sombra | Media | M | 3 | # | Pendiente | Simulación solar |
-| HU-08 | Consulta de sombra por punto | Usuario | seleccionar un punto del mapa | saber a qué horas estará a la sombra | Media | M | 3 | # | Pendiente | Simulación solar |
-| HU-09 | Evolución estacional de la sombra | Usuario | comparar la sombra en distintas estaciones | planificar rutas o estancias futuras | Baja | L | 3 | # | Pendiente | Simulación solar |
-| HU-10 | Selección de origen y destino | Peatón / Ciclista | seleccionar origen y destino | calcular una ruta entre ambos | Alta | S | 2 | # | Pendiente | Rutas |
-| HU-11 | Búsqueda de lugares | Usuario | buscar lugares por nombre | seleccionar origen, destino o aparcamiento rápidamente | Alta | M | 2 | # | Pendiente | Búsqueda |
-| HU-12 | Ruta más rápida | Peatón / Ciclista | ver la ruta más rápida entre dos puntos | llegar cuanto antes | Alta | M | 2 | # | Pendiente | Rutas |
-| HU-13 | Ruta más sombreada | Peatón / Ciclista | ver la ruta con más sombra entre dos puntos | reducir el calor | Alta | L | 3 | # | Pendiente | Rutas |
-| HU-14 | Ruta equilibrada | Peatón / Ciclista | ver una ruta que equilibre sombra y tiempo | no dar un rodeo excesivo | Media | M | 3 | # | Pendiente | Rutas |
-| HU-15 | Preferencias de ruta | Peatón / Ciclista | ajustar la importancia de la sombra frente a distancia o tiempo | elegir la ruta según mis preferencias | Media | M | 3 | # | Pendiente | Rutas |
-| HU-16 | Aparcamiento con sombra | Conductor | saber qué zonas de aparcamiento tendrán sombra durante mi estancia | evitar que el coche se caliente | Media | M | 3 | # | Pendiente | Aparcamiento |
-| HU-17 | Probabilidad de plaza libre | Conductor | conocer la probabilidad de que haya una plaza libre en una zona y franja horaria | decidir dónde dirigirme | Baja | L | 3 | # | Pendiente | Aparcamiento |
-| HU-19 | Reportar cambios en el mapa | Usuario | reportar cambios en el mapa (árboles, edificios, sombras, aparcamiento) | mantener precisas las recomendaciones | Baja | L | 3 | # | Pendiente | Comunidad |
+| HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme | Alta | M | 2 | | Pendiente | Visualización |
+| HU-02 | Visualización del campus | Peatón / Ciclista / Conductor | visualizar el campus con edificios y árboles | orientarme | Alta | L | 2 | | Pendiente | Visualización |
+| HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos | Alta | M | 2 | | Pendiente | Visualización |
+| HU-04 | Navegación en el mapa 2 | Peatón / Ciclista / Conductor | alternar entre 2D y 3D | elegir la perspectiva más cómoda | Alta | M | 2 | | Pendiente | Visualización |
+| HU-05 | Posición solar por fecha y hora | Peatón / Ciclista / Conductor | ver la posición del sol para una fecha y hora determinada | ver la iluminación del campus | Alta | M | 2 | | Pendiente | Simulación solar |
+| HU-06 | Simulación horaria del sol | Peatón / Ciclista / Conductor | simular el paso del tiempo | ver cómo cambia la posición del sol | Alta | M | 2 | | Pendiente | Simulación solar |
+| HU-07 | Proyección de sombras | Peatón / Ciclista / Conductor | ver las sombras proyectadas por árboles y edificios | identificar zonas de sombra | Alta | L | 2 | | Pendiente | Simulación solar |
+| HU-08 | Consulta de sombra por hora | Peatón / Ciclista / Conductor | seleccionar una hora determinada | ver dónde habrá sombra en ese momento | Media | M | 3 | | Pendiente | Simulación solar |
+| HU-09 | Consulta de sombra por punto | Peatón / Ciclista / Conductor | seleccionar un punto del mapa | ver a qué horas estará a la sombra | Media | M | 3 | | Pendiente | Simulación solar |
+| HU-10 | Evolución estacional de la sombra | Peatón / Ciclista / Conductor | comparar la sombra en distintas estaciones | planificar rutas futuras | Baja | L | 3 | | Pendiente | Simulación solar |
+| HU-11 | Selección de origen y destino | Peatón / Ciclista | seleccionar una posición de origen y otra de destino | calcular la ruta entre ambos | Alta | S | 2 | | Pendiente | Rutas |
+| HU-12 | Búsqueda de lugares | Peatón / Ciclista / Conductor | buscar lugares por nombre | seleccionar destino, origen o zona de aparcamiento más fácilmente | Alta | M | 2 | | Pendiente | Búsqueda |
+| HU-13 | Ruta más rápida | Peatón / Ciclista | ver la ruta más rápida entre dos puntos | llegar cuanto antes | Alta | M | 2 | | Pendiente | Rutas |
+| HU-14 | Ruta más sombreada | Peatón / Ciclista | ver la ruta más sombreada entre dos puntos | reducir el calor y la exposición solar recibidos | Alta | L | 3 | | Pendiente | Rutas |
+| HU-15 | Ruta equilibrada | Peatón / Ciclista | ver la ruta que equilibre sombra y tiempo | reducir el calor y la exposición solar sin dar rodeos excesivos | Media | M | 3 | | Pendiente | Rutas |
+| HU-16 | Preferencias de ruta | Peatón / Ciclista | ajustar la importancia de la sombra frente a la distancia o el tiempo | elegir la ruta según mis preferencias | Media | M | 3 | | Pendiente | Rutas |
+| HU-17 | Aparcamiento con sombra | Conductor | saber qué zonas de aparcamiento tendrán sombra durante mi estancia | evitar que el coche se caliente | Media | M | 3 | | Pendiente | Aparcamiento |
+| HU-18 | Probabilidad de plaza libre | Conductor | conocer la probabilidad de que haya una plaza libre en una zona y franja horaria | decidir dónde dirigirme | Baja | L | 3 | | Pendiente | Aparcamiento |
+| HU-19 | Reportar cambios en el mapa | Peatón / Ciclista / Conductor | reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento) | que las recomendaciones de sombra sigan siendo precisas | Baja | L | 3 | | Pendiente | Comunidad |
 
 ## Épicas
 
