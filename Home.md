@@ -3,11 +3,11 @@
 Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la exposición solar, y a conductores a localizar aparcamiento con la mayor sombra posible cerca de las facultades de la UCM durante sus estancias.
 
 **Asignatura:** Ingeniería del Software I — UCM — Curso 2026/27  
-**Equipo:** [Nombre 1], [Nombre 2], [Nombre 3], [Nombre 4], [Nombre 5]  
-**Repositorio:** [enlace al repo](https://github.com/usuario/repo)  
-**README:** [enlace al README](https://github.com/usuario/repo#readme)
-**Tablero Kanban:** [enlace a Projects](https://github.com/users/usuario/projects/1)  
-**Issues:** [enlace a issues](https://github.com/usuario/repo/issues)
+**Equipo:** Galileo García Herraiz, Min Guan, José Manuel Lara Domenech, Víctor Sánchez Romero, Ouyang Zhou Zhou   
+**Repositorio:** [enlace al repo](https://github.com/jolara04-svg/Buscador_Sombras_Seguro)  
+**README:** [enlace al README](https://github.com/jolara04-svg/Buscador_Sombras_Seguro#readme)
+**Tablero:** [enlace a Projects](https://github.com/users/jolara04-svg/projects/1)  
+**Issues:** [enlace a issues](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues)
 
 ---
 
@@ -15,11 +15,9 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la 
 
 Este proyecto desarrolla una aplicación que:
 
-- Calcula rutas para peatones y ciclistas minimizando la sombra recibida.
+- Calcula rutas para peatones y ciclistas maximizando la sombra recibida.
 - Ayuda a conductores a encontrar aparcamiento con sombra cerca de la UCM.
 - Visualiza el campus en 2D/3D con simulación solar y de sombras.
-
-El objetivo es aplicar Scrum y las prácticas de Ingeniería del Software I: requisitos, planificación, gestión de riesgos, control de versiones, calidad y trabajo en equipo.
 
 ---
 
@@ -28,9 +26,6 @@ El objetivo es aplicar Scrum y las prácticas de Ingeniería del Software I: req
 - [Backlog de producto](Backlog-de-producto): todas las Historias de Usuario (HU) con prioridad, tamaño y criterios de aceptación.
 - [Plantilla de HU](Plantilla-HU): formato común para redactar historias.
 - [Sprint 1](Sprint-1): planning, review, retrospectiva y reflexión.
-- [Sprint 2](Sprint-2): planning, review, retrospectiva y reflexión.
-- [Sprint 3](Sprint-3): planning, review, retrospectiva y reflexión.
-- [Reflexión final](Reflexion-final): cómo hemos mejorado en cada ceremonia.
 
 ---
 
@@ -56,18 +51,18 @@ El objetivo es aplicar Scrum y las prácticas de Ingeniería del Software I: req
 
 | Nombre | Rol Scrum | GitHub |
 |---|---|---|
-| [Nombre 1] | Product Owner | @usuario1 |
-| [Nombre 2] | Scrum Master | @usuario2 |
-| [Nombre 3] | Desarrollador | @usuario3 |
-| [Nombre 4] | Desarrollador | @usuario4 |
-| [Nombre 5] | Desarrollador | @usuario5 |
+| Galileo García Herraiz | Product Owner | @usuario1 |
+| Ouyang Zhou Zhou | Scrum Master | @whymee-byte |
+| Min Guan | Desarrollador | @Min-Guan |
+| José Manuel Lara Domenech | Desarrollador | @jolara04-svg |
+| Víctor Sánchez Romero | Desarrollador | @visanc11 |
 
 ---
 
 ## 🚦 Estado del proyecto
 
 - **Fase actual:** Sprint 1 — definición de requisitos y MVP.
-- **Última actualización:** [fecha]
+- **Última actualización:** [fecha] 02/10/2026
 
 ---
 
