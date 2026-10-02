@@ -4,10 +4,10 @@
 - **Quiero**: ver mi ubicación en un mapa
 - **Para**: orientarme
 - **Criterios de aceptación**: el mapa carga, muestra un indicador con mi posición, permite zoom y desplazamiento
-- **Prioridad**: Alta / Media / Baja (?)
-- **Tamaño**: S / M / L (?)
-- **Sprint**: (?)
-- **Issue**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
+- **Sprint**: 
+- **Issue**: 
 
 ### HU-02: Visualización del campus
 
@@ -15,10 +15,10 @@
 - **Quiero**: visualizar el campus con edificios y arboles
 - **Para**: para orientarme
 - **Criterios de aceptación**: se cargan los modelos representativos de edificios y árboles en la pantalla (?)
-- **Prioridad**: Alta / Media / Baja (?)
-- **Tamaño**: S / M / L (?)
-- **Sprint**: (?)
-- **Issue**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
+- **Sprint**: 
+- **Issue**: 
 
 ### HU-03: Navegación en el mapa 1
 
@@ -26,8 +26,8 @@
 - **Quiero**: poder rotar y hacer zoom en el mapa 3D
 - **Para**: explorar el campus desde distintos ángulos
 - **Criterios de aceptación**: controles de rotación y zoom, la vista cambia sin recargar
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
@@ -37,8 +37,8 @@
 - **Quiero**: alternar entre 2D y 3D
 - **Para**: elegir la perspectiva más cómoda
 - **Criterios de aceptación**: botón para alternar, la vista cambia sin recargar la pantalla de nuevo
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
@@ -46,154 +46,163 @@
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: ver la posición del sol para una fecha y hora determinada
-- **Para**: ver la iluminación del mapa
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Para**: ver la iluminación del campus
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
-### HU-05: Título
+### HU-06: Simulación horaria del sol
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: tener un slider
-- **Para**: poder mover las horas y así observar el cambio de la posición del sol
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: simular el paso del tiempo
+- **Para**: ver cómo cambia la posición del sol
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
-### HU-06: Título
+### HU-07: Proyección de sombras
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: ver cómo el sol proyecta las sombras de un edificio o un árbol sobre el suelo
-- **Para**: poder mover las horas y así observar el cambio de la posición del sol
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: ver las proyecciones del sol por los árboles y edificios 
+- **Para**: ver zonas de sombra
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
-### HU-07: Título
+### HU-08: Consulta de sombra por hora
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: poder seleccionar una hora determinada
-- **Para**: ver dónde habrá sombra
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: seleccionar una hora determinada
+- **Para**: ver dónde habrá sombra en ese momento
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**: 
 
-### HU-08: Título
+### HU-09: Consulta de sombra por punto
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: seleccionar un sitio determinado
-- **Para**: ver a qué hora habrá sombra
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: seleccionar un punto del mapa
+- **Para**: ver a qué horas estará a la sombra
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-09: Título
+### HU-10: Evolución estacional de la sombra
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
-- **Quiero**: saber como cambia la localización y cantidad de sombra a lo largo de las estaciones
-- **Para**: poder planificar rutas futuras.
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: comparar la sombra en distintas estaciones
+- **Para**: planificar rutas futuras
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-10: Título
+### HU-11: Selección de origen y destino
 
 - **Rol**: `peatón` / `ciclista`
-- **Quiero**: poder seleccionar una posición de inicio y otra de fin
-- **Para**: 
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: seleccionar una posición de origen y otra de destino
+- **Para**: calcular la ruta entre ambos
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-11: Título
+### HU-12: Búsqueda de lugares
 
 - **Rol**: `peatón` / `ciclista` / `conductor` 
-- **Quiero**: tener una barra de búsquedas
-- **Para**: encontrar el sitio que busco de manera más fácil
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: buscar lugares por nombre
+- **Para**: seleccionar destino, origen o zona de aparcamiento más fácilmente
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-12: Título
+### HU-13: Ruta más rápida
 
 - **Rol**: `peatón` / `ciclista`
-- **Quiero**: que me muestre la ruta más rápida de un sitio a otro
-- **Para**: encontrar el sitio que busco de manera más fácil
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: ver la ruta más rapida entre dos puntos
+- **Para**: llegar cuanto antes
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-13: Título
+### HU-14: Ruta más sombreada
 
 - **Rol**: `peatón` / `ciclista`
-- **Quiero**: que me muestre la ruta que priorice la cantidad de sombra más rápida de un sitio a otro
-- **Para**: no morirme de calor en el trayecto
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: ver la ruta más sombreada entre dos puntos
+- **Para**: reducir el calor y la exposición solar recibidos
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-14: Título
+### HU-15: Ruta equilibrada
 
 - **Rol**: `peatón` / `ciclista`
-- **Quiero**: tener opciones para personalizar el peso que le doy a la sombra
-- **Para**: maximizar eficiencia y mitigar zonas calurosas
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: ver la ruta que equilibre sombra y tiempo
+- **Para**: reducir el calor y la exposición solar sin dar rodeos excesivos
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-15: Título
+### HU-16: Preferencias de ruta
+
+- **Rol**: `peatón` / `ciclista`
+- **Quiero**: ajustar la importancia de la sombra frente a la distancia o el tiempo
+- **Para**: elegir la ruta según mis preferencias
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
+- **Sprint**: 
+- **Issue**:
+
+### HU-17: Aparcamiento con sombra
 
 - **Rol**: `conductor`
-- **Quiero**: saber qué plazas de acaparamiento estarán en la sombra durante mi estancia independientemente de si está ocupada o no
-- **Para**: no sobrecalentar mi coche  (quizás no)
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: saber qué zonas de aparcamiento tendrán sombra durante mi estancia
+- **Para**: evitar que el coche se caliente
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
 
-### HU-16: Título
+### HU-18: Probabilidad de plaza libre
 
 - **Rol**: `conductor`
-- **Quiero**: saber la probabilidad de que una plaza de aparcamiento esté libre a cierta hora
-- **Para**: no sobrecalentar mi coche  (quizás no)
-- **Criterios de aceptación**:
-  - ...
-- **Prioridad**: Alta / Media / Baja
-- **Tamaño**: S / M / L
+- **Quiero**: conocer la probabilidad de que haya una plaza libre en una zona y franja horaria
+- **Para**: decidir dónde dirigirme
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
+- **Sprint**: 
+- **Issue**:
+
+### HU-19: Título
+
+- **Rol**: `peatón` / `ciclista`/ `conductor`
+- **Quiero**: reportar cambios en el mapa (árboles, edificios, sombras, zonas de aparcamiento)
+- **Para**: que las recomendaciones de sombra sigan siendo precisas
+- **Criterios de aceptación**: (?)
+- **Prioridad**: 
+- **Tamaño**: 
 - **Sprint**: 
 - **Issue**:
