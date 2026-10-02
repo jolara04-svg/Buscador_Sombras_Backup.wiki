@@ -11,7 +11,7 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la 
 
 ---
 
-## 📌 Descripción
+## Descripción
 
 Este proyecto desarrolla una aplicación que:
 
@@ -21,7 +21,7 @@ Este proyecto desarrolla una aplicación que:
 
 ---
 
-## 🗂️ Estructura de la Wiki
+## Estructura de la Wiki
 
 - [Backlog de producto](Backlog-de-producto): todas las Historias de Usuario (HU) con prioridad, tamaño y criterios de aceptación.
 - [Plantilla de HU](Plantilla-HU): formato común para redactar historias.
@@ -47,7 +47,7 @@ Este proyecto desarrolla una aplicación que:
 
 ---
 
-## 👥 Equipo y roles
+## Equipo y roles
 
 | Nombre | Rol Scrum | GitHub |
 |---|---|---|
@@ -59,14 +59,14 @@ Este proyecto desarrolla una aplicación que:
 
 ---
 
-## 🚦 Estado del proyecto
+## Estado del proyecto
 
 - **Fase actual:** Sprint 1 — definición de requisitos y MVP.
 - **Última actualización:** [fecha] 02/10/2026
 
 ---
 
-## 📚 Convenciones
+## Convenciones
 
 - **Idioma:** español.
 - **Formato de HU:** `Como [usuario], quiero [acción], para [beneficio]`.
