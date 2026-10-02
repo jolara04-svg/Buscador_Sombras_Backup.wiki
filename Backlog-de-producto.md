@@ -40,7 +40,7 @@
 
 ## Criterios de aceptación
 
-Los criterios detallados de cada HU se encuentran en su página individual o en el issue correspondiente. En esta tabla solo se resume la información principal.
+Los criterios detallados de cada HU se encuentran en la página de [historias de usuario](Historias-de-usuario) o en el issue correspondiente. 
 
 ## Estados
 
