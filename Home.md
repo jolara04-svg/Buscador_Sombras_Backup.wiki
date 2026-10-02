@@ -5,7 +5,6 @@ Aplicación que ayuda a peatones y ciclistas a encontrar rutas que minimizan la 
 **Asignatura:** Ingeniería del Software I — UCM — Curso 2026/27  
 **Equipo:** Galileo García Herraiz, Min Guan, José Manuel Lara Domenech, Víctor Sánchez Romero, Ouyang Zhou Zhou   
 **Repositorio:** [enlace al repo](https://github.com/jolara04-svg/Buscador_Sombras_Seguro)  
-**README:** [enlace al README](https://github.com/jolara04-svg/Buscador_Sombras_Seguro#readme)
 **Tablero:** [enlace a Projects](https://github.com/users/jolara04-svg/projects/1)  
 **Issues:** [enlace a issues](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues)
 
