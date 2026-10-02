@@ -1,26 +1,8 @@
 # Backlog de producto
 
-El **Product Backlog** es la lista priorizada de todo lo que el producto necesita. Aquí se recogen las Historias de Usuario (HU), sus prioridades, tamaños y el sprint en el que se abordan.
-
 - **Tablero Kanban:** [enlace a Projects](https://github.com/usuario/repo/projects/1)
 - **Issues:** [enlace a issues](https://github.com/usuario/repo/issues)
 - **Plantilla de HU:** [Plantilla-HU](Plantilla-HU)
-
-## Cómo leer esta tabla
-
-| Campo | Significado |
-|---|---|
-| **ID** | Identificador único de la HU (HU-01, HU-02…). |
-| **Título** | Nombre corto y claro. |
-| **Rol** | Tipo de usuario: peatón, ciclista, conductor, usuario, admin. |
-| **Quiero** | Acción que quiere realizar. |
-| **Para** | Beneficio o valor que obtiene. |
-| **Prioridad** | Alta / Media / Baja. |
-| **Tamaño** | S / M / L o puntos de historia. |
-| **Sprint** | Sprint en el que se aborda (si ya está asignada). |
-| **Issue** | Enlace al issue de GitHub. |
-| **Estado** | Pendiente / En sprint / Hecho. |
-| **Épica** | Agrupación temática. |
 
 ## Historias de usuario
 
