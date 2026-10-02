@@ -13,7 +13,7 @@
 
 - **Rol**: `peatón` / `ciclista` / `conductor`
 - **Quiero**: visualizar el campus con edificios y arboles
-- **Para**: para orientarme
+- **Para**: orientarme
 - **Criterios de aceptación**: se cargan los modelos representativos de edificios y árboles en la pantalla (?)
 - **Prioridad**: 
 - **Tamaño**: 
