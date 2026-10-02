@@ -41,7 +41,7 @@ Este proyecto desarrolla una aplicación que:
 - [Gestión de riesgos](Riesgos)
 - [Guía de contribución](Contribucion)
 - [Instalación y puesta en marcha](Instalacion)
-- []
+- [Uso de IA](Uso-de-IA)
 
 > A medida que avance el proyecto, se irán añadiendo más páginas.
 
