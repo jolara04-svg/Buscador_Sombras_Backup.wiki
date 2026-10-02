@@ -61,7 +61,7 @@ Este proyecto desarrolla una aplicación que:
 ## Estado del proyecto
 
 - **Fase actual:** Sprint 1 — definición de requisitos y MVP.
-- **Última actualización:** [fecha] 02/10/2026
+- **Última actualización:** 02/10/2026
 
 ---
 
