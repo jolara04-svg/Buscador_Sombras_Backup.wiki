@@ -35,8 +35,6 @@ Este proyecto desarrolla una aplicación que:
 - [Historias de usuario](Historias-de-usuario)
 - [Sprints](Sprints)
   - [Sprint 1](Sprint-1)
-  - [Sprint 2](Sprint-2)
-  - [Sprint 3](Sprint-3)
 - [Actas de reunión](Actas)
 - [Gestión de riesgos](Riesgos)
 - [Guía de contribución](Contribucion)
