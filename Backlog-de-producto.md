@@ -55,7 +55,3 @@ Se usa una escala simple:
 - **Alta:** imprescindible para el MVP.
 - **Media:** importante, pero no bloquea el MVP.
 - **Baja:** deseable, se aborda si hay tiempo.
-
-## Actualización
-
-Este backlog se revisa al final de cada sprint. Las HU pueden añadirse, eliminarse, dividirse o repriorizarse según el feedback y los resultados.
