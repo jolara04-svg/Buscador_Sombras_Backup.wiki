@@ -10,7 +10,7 @@ En este proyecto estamos usando IA generativa como apoyo al desarrollo. En esta 
 
 | Fecha | Herramienta | Dónde | Para qué | Validación humana |
 |---|---|---|---|---|
-| 02/10/26 | DeepSeek | Home, Historias de usuario, Sprint 1 | Tener una plantilla para comenzar a documentar el proyecto, mejorar la redacción, afinar los detalles de las historias de usuario | Revisado y ajustado por @jolara04-svg |
+| 02/10/26 | DeepSeek | Home, Historias de usuario, Sprint 1 | Tener una plantilla para comenzar a documentar el proyecto, mejorar la redacción y afinar los detalles de las historias de usuario | Revisado y ajustado por @jolara04-svg |
 
 ## Criterios de uso
 
