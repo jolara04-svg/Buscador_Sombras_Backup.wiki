@@ -1,6 +1,6 @@
 ## Sprint Planning
 
-**Fechas**: 23/09/26
+**Fechas**: 23/09/26 
 **Objetivo**: Definición de HUs, organización del equipo
 
 ## Sprint Review
