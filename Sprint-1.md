@@ -18,7 +18,8 @@
 - Repositorio, Wiki y tablero Kanban configurados.  
 - Convenciones de issues, ramas y milestones definidas. 
  
-**Backlog actualizado**: ...  
+**Backlog actualizado**:
+- HU revisadas y priorizadas.
 
 ## Sprint Retrospective 
 
