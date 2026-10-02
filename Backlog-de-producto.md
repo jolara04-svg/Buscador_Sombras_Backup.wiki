@@ -1,6 +1,6 @@
 # Backlog de producto
 
-- **Tablero Kanban:** [enlace a Projects](https://github.com/usuario/repo/projects/1)
+- **Tablero:** [enlace a Projects](https://github.com/usuario/repo/projects/1)
 - **Issues:** [enlace a issues](https://github.com/usuario/repo/issues)
 - **Plantilla de HU:** [Plantilla-HU](Plantilla-HU)
 
@@ -26,8 +26,6 @@
 | HU-16 | Aparcamiento con sombra | Conductor | saber qué zonas de aparcamiento tendrán sombra durante mi estancia | evitar que el coche se caliente | Media | M | 3 | # | Pendiente | Aparcamiento |
 | HU-17 | Probabilidad de plaza libre | Conductor | conocer la probabilidad de que haya una plaza libre en una zona y franja horaria | decidir dónde dirigirme | Baja | L | 3 | # | Pendiente | Aparcamiento |
 | HU-19 | Reportar cambios en el mapa | Usuario | reportar cambios en el mapa (árboles, edificios, sombras, aparcamiento) | mantener precisas las recomendaciones | Baja | L | 3 | # | Pendiente | Comunidad |
-
-> **Nota:** algunas HU pueden dividirse en tareas más pequeñas. En ese caso, se crean nuevas filas con ID `HU-XXa`, `HU-XXb`, etc.
 
 ## Épicas
 
