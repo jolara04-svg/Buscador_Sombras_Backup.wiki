@@ -8,10 +8,10 @@
 
 | ID | Título | Rol | Quiero | Para | Prioridad | Tamaño | Sprint | Issue | Estado | Épica |
 |---|---|---|---|---|---|---|---|---|---|---|
-| HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme |  |  |  |  | Pendiente | Visualización |
-| HU-02 | Visualización del campus | Peatón / Ciclista / Conductor | visualizar el campus con edificios y árboles | orientarme |  |  |  |  | Pendiente | Visualización |
-| HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos |  |  |  | | Pendiente | Visualización |
-| HU-04 | Navegación en el mapa 2 | Peatón / Ciclista / Conductor | alternar entre 2D y 3D | elegir la perspectiva más cómoda | | | | | Pendiente | Visualización |
+| HU-01 | Mapa con mi ubicación | Peatón / Ciclista / Conductor | ver mi ubicación en un mapa | orientarme | Alta | M | 1 | 1 | En progreso| Visualización |
+| HU-02 | Visualización del campus | Peatón / Ciclista / Conductor | visualizar el campus con edificios y árboles | orientarme | Media | L | 2 | 2| Pendiente | Visualización |
+| HU-03 | Navegación en el mapa 1 | Peatón / Ciclista / Conductor | rotar y hacer zoom en el mapa 3D | explorar el campus desde distintos ángulos | Alta | M | 2 | 3 | En progreso| Visualización |
+| HU-04 | Navegación en el mapa 2 | Peatón / Ciclista / Conductor | alternar entre 2D y 3D | elegir la perspectiva más cómoda |  | | | | Pendiente | Visualización |
 | HU-05 | Posición solar por fecha y hora | Peatón / Ciclista / Conductor | ver la posición del sol para una fecha y hora determinada | ver la iluminación del campus | | | | | Pendiente | Simulación solar |
 | HU-06 | Simulación horaria del sol | Peatón / Ciclista / Conductor | simular el paso del tiempo | ver cómo cambia la posición del sol | | | | | Pendiente | Simulación solar |
 | HU-07 | Proyección de sombras | Peatón / Ciclista / Conductor | ver las sombras proyectadas por árboles y edificios | identificar zonas de sombra | |  | | | Pendiente | Simulación solar |
@@ -40,17 +40,3 @@
 ## Criterios de aceptación
 
 Los criterios detallados de cada HU se encuentran en la página de [historias de usuario](Historias-de-usuario) o en el [issue](https://github.com/jolara04-svg/Buscador_Sombras_Seguro/issues) correspondiente. 
-
-## Estados
-
-- **Pendiente:** aún no se ha empezado.
-- **En sprint:** está en el Sprint Backlog actual.
-- **Hecho:** completada y validada.
-
-## Priorización
-
-Se usa una escala simple:
-
-- **Alta:** imprescindible para el MVP.
-- **Media:** importante, pero no bloquea el MVP.
-- **Baja:** deseable, se aborda si hay tiempo.
